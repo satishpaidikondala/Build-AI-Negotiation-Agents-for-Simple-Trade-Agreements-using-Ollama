@@ -1,0 +1,32 @@
+{
+  "usa": {
+    "country": "United States of America",
+    "priorities": [
+      "Reduce tariffs on technology products",
+      "Strengthen intellectual property (IP) protection clauses"
+    ],
+    "flexibility": {
+      "tariffs": 0.7,
+      "ip_protection": 0.3
+    },
+    "red_lines": [
+      "Refuse to weaken IP protections",
+      "No tariffs above 25% on technology products"
+    ]
+  },
+  "china": {
+    "country": "China",
+    "priorities": [
+      "Gain greater market access for agricultural products",
+      "Limit restrictions on technology transfer"
+    ],
+    "flexibility": {
+      "market_access": 0.8,
+      "tech_transfer_limits": 0.4
+    },
+    "red_lines": [
+      "Refuse to accept technology transfer bans",
+      "Require fair access to US agricultural markets"
+    ]
+  }
+}
